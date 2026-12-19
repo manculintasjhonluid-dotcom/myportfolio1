@@ -40,7 +40,7 @@ nav a:hover,nav a.on{border-color:var(--y)!important}
 
 .hero{display:grid;grid-template-columns:1.25fr 1fr;gap:4vw;align-items:center;min-height:85vh;padding-top:3rem;padding-bottom:3rem;color:var(--y)}
 
-h1{font-size:clamp(3.2rem,9vw,9rem);margin:.5rem 0 1.5rem;overflow-wrap:anywhere}
+h1{font-size:clamp(2.4rem,5.2vw,6.5rem);margin:.5rem 0 1.5rem;overflow-wrap:normal}
 
 .hero p{max-width:34rem}
 .hero .btn{margin-top:1.5rem}
